@@ -4,8 +4,6 @@ An API automation portfolio project using Playwright and TypeScript to test auth
 
 The suite sends HTTP requests directly, without opening a browser, using [Playwright's API testing capabilities](https://playwright.dev/docs/api-testing). It demonstrates reusable API clients, test fixtures, centralized test data, positive and negative scenarios, response assertions, and JSON schema validation.
 
-This is an independent practice project, not a claim of production automation experience or complete API coverage.
-
 ## Current status
 
 - Nine scenarios across three test files, with one Playwright project named `api`.
