@@ -1,15 +1,16 @@
 # Restful Booker API Test Automation
 
+[![Tests](https://github.com/LiviuBelibou/qa-automation-restful-booker-api-playwright/actions/workflows/api-tests.yml/badge.svg)](https://github.com/LiviuBelibou/qa-automation-restful-booker-api-playwright/actions/workflows/api-tests.yml)
+
+[Browse the nine scenarios](tests) · [Latest runs and reports](https://github.com/LiviuBelibou/qa-automation-restful-booker-api-playwright/actions/workflows/api-tests.yml)
+
 An API automation portfolio project using Playwright and TypeScript to test authentication and booking workflows in Restful Booker.
 
 The suite sends HTTP requests directly, without opening a browser, using [Playwright's API testing capabilities](https://playwright.dev/docs/api-testing). It demonstrates reusable API clients, test fixtures, centralized test data, positive and negative scenarios, response assertions, and JSON schema validation.
 
-## Current status
+## What I look for
 
-- Nine scenarios across three test files, with one Playwright project named `api`.
-- Local TypeScript, ESLint, formatting checks, and all nine tests passed during setup.
-- The [first GitHub Actions run](https://github.com/LiviuBelibou/qa-automation-restful-booker-api-playwright/actions/runs/34712913180) passed all nine tests and code-quality checks. The HTML report was uploaded successfully.
-- The `main` branch is protected by the active [`protect-main` ruleset](https://github.com/LiviuBelibou/qa-automation-restful-booker-api-playwright/rules/23081959).
+A successful HTTP response can still contain the wrong booking. I check the returned fields as well as the response schema. For a failed run, inspect the first failure and its request context before relying on a retry.
 
 ## Technology
 
